@@ -1,5 +1,6 @@
-# Strategy
-
-- One specific, relatable detail carries the entry instead of a generic joke.
-- Kept inside the brief limit (200 characters): 22 words, 156 characters.
-- Punchline lands at the end; no explanation after it.
+# Strategy: honest excuse timeline
+Each weekday adds a fresh cause, so the excuse escalates.
+Meetings about the deadline blame process, not a person.
+Renaming final_v9 is the detail every office worker recognises.
+The changed brief lands last as the real culprit.
+One sentence and 156 characters respect the brief limit.
